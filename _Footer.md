@@ -1,1 +1,0 @@
-![alt text](../blob/master/exam/shakals.png)
