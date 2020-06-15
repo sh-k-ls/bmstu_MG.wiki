@@ -1,1 +1,1 @@
-<img src="https://github.com/Winterpuma/bmstu_MG/blob/master/exam/shakals.png">
+<img src="https://github.com/Winterpuma/bmstu_MG/blob/master/exam/shakals.png" height=50>
