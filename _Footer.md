@@ -1,0 +1,1 @@
+<img src="https://github.com/Winterpuma/bmstu_MG/blob/master/exam/shakals.png">
